@@ -2,9 +2,9 @@
    Portfolio starter – edit the CONFIG block below first!
    ===================================================== */
 const CONFIG = {
-  name: "Your Name",
-  username: "your-username",            // your GitHub username
-  repo: "your-username.github.io",      // repository name (user site)
+  name: "Saurav Khadka",
+  username: "Sauravkhadka11",            // your GitHub username
+  repo: "Saurav.github.io",      // repository name (user site)
   bio: "I am a Web Design Fundamentals student. This site is written in plain HTML, CSS and JavaScript, and it is hosted for free on GitHub Pages.",
   skills: ["HTML5", "CSS3", "Flexbox", "CSS Grid", "JavaScript", "Git & GitHub", "Responsive design"],
   projects: [
@@ -17,7 +17,7 @@ const CONFIG = {
 };
 
 /* ---------- 1. Fill in personal details ---------- */
-document.title = CONFIG.name + " – Web Design Portfolio";
+document.title = CONFIG.name + " Web Design Portfolio";
 document.querySelectorAll('[data-bind="name"]').forEach(el => (el.textContent = CONFIG.name));
 document.querySelectorAll('[data-bind="bio"]').forEach(el => (el.textContent = CONFIG.bio));
 
@@ -139,7 +139,7 @@ form.addEventListener("submit", e => {
   const okMsg = setError("msg", msg.length >= 10 ? "" : "Please write at least 10 characters.");
 
   if (okName && okEmail && okMsg) {
-    note.textContent = `Thanks, ${name}! (Demo only – no message was sent.)`;
+    note.textContent = `Thanks, ${name}! (Demo only no message was sent.)`;
     form.reset();
   } else {
     note.textContent = "";
